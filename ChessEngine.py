@@ -247,7 +247,6 @@ class GameState():
                         self.addEnpassantMove(Move((r,c),(r+1,c+1),self.board,isEnpassantMove=True), moves)
     
     def addEnpassantMove(self,move,moves):
-        #two pawns leave their squares at once, so try the move and look at the king
         self.makeMove(move)
         self.whiteToMove = not self.whiteToMove
         inCheck = self.checkForPinsAndChecks()[0]
